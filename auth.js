@@ -1,6 +1,7 @@
-// LOGIN
 const loginForm = document.getElementById("loginForm");
+const registerForm = document.getElementById("registerForm");
 
+// Login
 if (loginForm) {
     loginForm.addEventListener("submit", function (e) {
         e.preventDefault();
@@ -8,9 +9,8 @@ if (loginForm) {
         const email = document.getElementById("email").value;
         const password = document.getElementById("password").value;
 
-        // Dummy authentication (backend later connect pannalaam)
         if (email === "student@gmail.com" && password === "123456") {
-            localStorage.setItem("isLoggedIn", "true");
+            localStorage.setItem("studentEmail", email);
             window.location.href = "dashboard.html";
         } else {
             alert("Invalid login details");
@@ -18,13 +18,12 @@ if (loginForm) {
     });
 }
 
-// REGISTER
-const registerForm = document.getElementById("registerForm");
-
+// Register
 if (registerForm) {
     registerForm.addEventListener("submit", function (e) {
         e.preventDefault();
-        alert("Registration successful! Please login.");
+        alert("Registration successful. Please login.");
         window.location.href = "index.html";
     });
 }
+

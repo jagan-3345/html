@@ -1,21 +1,21 @@
 * {
     box-sizing: border-box;
-    font-family: Arial, sans-serif;
+    font-family: "Segoe UI", Tahoma, sans-serif;
 }
 
 body {
-    background-color: #f4f6f8;
     margin: 0;
-    padding: 0;
+    background: linear-gradient(120deg, #e0e7ff, #f8fafc);
 }
 
+/* Login / Register Card */
 .container {
-    width: 350px;
-    margin: 100px auto;
-    background: #ffffff;
-    padding: 25px;
-    border-radius: 6px;
-    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    width: 360px;
+    margin: 90px auto;
+    background: white;
+    padding: 28px;
+    border-radius: 10px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
 }
 
 h2 {
@@ -25,21 +25,24 @@ h2 {
 
 input {
     width: 100%;
-    padding: 10px;
-    margin-bottom: 12px;
+    padding: 11px;
+    margin-bottom: 14px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
 }
 
 button {
     width: 100%;
-    padding: 10px;
-    background: #2563eb;
+    padding: 11px;
+    background: #6366f1;
     color: white;
     border: none;
+    border-radius: 6px;
     cursor: pointer;
 }
 
 button:hover {
-    background: #1e40af;
+    background: #4f46e5;
 }
 
 .link {
@@ -47,28 +50,63 @@ button:hover {
     margin-top: 10px;
 }
 
-.link a {
-    text-decoration: none;
-    color: #2563eb;
-}
-
-/* Dashboard */
-
+/* Navbar */
 .navbar {
-    background: #2563eb;
+    background: #6366f1;
     color: white;
-    padding: 15px;
+    padding: 14px 20px;
     display: flex;
     justify-content: space-between;
 }
 
+/* Dashboard */
 .dashboard {
-    padding: 20px;
+    padding: 25px;
 }
 
-#courseList li {
+.card {
     background: white;
-    margin: 8px 0;
+    padding: 16px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    margin-bottom: 20px;
+}
+
+.attendance p {
+    font-size: 18px;
+    color: #16a34a;
+}
+
+.subject-section {
+    margin-bottom: 25px;
+}
+
+.subject-section ul {
+    list-style: none;
+    padding: 0;
+}
+
+.subject-section li {
+    background: white;
+    margin-bottom: 10px;
+    padding: 14px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+/* Marks Table */
+.marks-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.marks-table th {
+    background: #6366f1;
+    color: white;
     padding: 10px;
-    border-radius: 4px;
+}
+
+.marks-table td {
+    padding: 10px;
+    background: #f1f5f9;
 }
